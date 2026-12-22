@@ -133,8 +133,8 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
 <div class="date-display"><span class="date-text">📅 22 Desember - 23 Desember 2026</span></div>
 
 <div class="stats-bar">
-  <div class="stat-item"><span class="stat-num">17</span><span class="stat-lbl">Pertandingan</span></div>
-  <div class="stat-item"><span class="stat-num">13</span><span class="stat-lbl">Liga</span></div>
+  <div class="stat-item"><span class="stat-num">30</span><span class="stat-lbl">Pertandingan</span></div>
+  <div class="stat-item"><span class="stat-num">10</span><span class="stat-lbl">Liga</span></div>
   <div class="stat-item"><span class="stat-num">100%</span><span class="stat-lbl">Terupdate</span></div>
 </div>
 
@@ -148,19 +148,16 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
     <div class="select-box">
       <select class="fselect" id="leagueFilter" onchange="filterLeague(this.value)">
         <option value="all">Semua Liga</option>
-<option value="ENGLISH PREMIER LEAGUE">🏆 ENGLISH PREMIER LEAGUE</option>
-<option value="SPAIN LA LIGA">🏆 SPAIN LA LIGA</option>
-<option value="AUSTRALIA A LEAGUE">🏆 AUSTRALIA A LEAGUE</option>
+<option value="ITALY SUPER CUP">🏆 ITALY SUPER CUP</option>
 <option value="LIGA PORTUGAL">🏆 LIGA PORTUGAL</option>
-<option value="SPAIN LA LIGA 2">🏆 SPAIN LA LIGA 2</option>
-<option value="TURKIYE SUPER LEAGUE">🏆 TURKIYE SUPER LEAGUE</option>
 <option value="INDONESIA SUPER LEAGUE">🏆 INDONESIA SUPER LEAGUE</option>
-<option value="NORWAY 1ST DIV PLAYOFF">🏆 NORWAY 1ST DIV PLAYOFF</option>
-<option value="ROMANIA SUPERLIGA">🏆 ROMANIA SUPERLIGA</option>
-<option value="SAUDI ARABIA PRO LEAGUE">🏆 SAUDI ARABIA PRO LEAGUE</option>
-<option value="CYPRUS 1ST DIV">🏆 CYPRUS 1ST DIV</option>
-<option value="TURKIYE 1ST LIG">🏆 TURKIYE 1ST LIG</option>
-<option value="GERMANY WOMEN BUNDESLIGA">🏆 GERMANY WOMEN BUNDESLIGA</option>
+<option value="THAILAND LEAGUE 1">🏆 THAILAND LEAGUE 1</option>
+<option value="ENGLISH LEAGUE ONE">🏆 ENGLISH LEAGUE ONE</option>
+<option value="EGYPT PREMIER LEAGUE">🏆 EGYPT PREMIER LEAGUE</option>
+<option value="LIGA PORTUGAL 2">🏆 LIGA PORTUGAL 2</option>
+<option value="AZERBAIJAN PREMIER LEAGUE">🏆 AZERBAIJAN PREMIER LEAGUE</option>
+<option value="ENGLISH FOOTBALL LEAGUE TROPHY">🏆 ENGLISH FOOTBALL LEAGUE TROPHY</option>
+<option value="PORTUGAL LIGA NEXT GEN U23">🏆 PORTUGAL LIGA NEXT GEN U23</option>
 
       </select>
     </div>
@@ -180,30 +177,30 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
 
 <div id="matchesContainer">
 
-<div class="league-block" data-league="ENGLISH PREMIER LEAGUE">
+<div class="league-block" data-league="ITALY SUPER CUP">
   <div class="league-inner">
     <div class="league-crown">
-      <div class="crown-name">🏆 ENGLISH PREMIER LEAGUE 🏆</div>
+      <div class="crown-name">🏆 ITALY SUPER CUP 🏆</div>
       <div class="match-count">1 Match</div>
     </div>
 
-    <div class="match-card even" data-teams="chelsea aston villa" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="inter milan lazio" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/yvwvtu1448813215.png" alt="Chelsea" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNIRTwvdGV4dD48L3N2Zz4=';" />
-            <span class="team-name">Chelsea</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png" alt="Inter Milan" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPklNPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Inter Milan</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">2 : 1</div>
-          <div class="match-dt">22/12<br />03:00 WIB</div>
+          <div class="match-dt">23/12<br />03:00 WIB</div>
           <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Aston Villa</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/jykrpv1717309891.png" alt="Aston Villa" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFWPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Lazio</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png" alt="Lazio" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkxBWjwvdGV4dD48L3N2Zz4=';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -211,93 +208,9 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Chelsea -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Inter Milan -0.5</span><span class="col-note">Performa Home Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Chelsea Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="league-block" data-league="SPAIN LA LIGA">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 SPAIN LA LIGA 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="athletic bilbao real betis" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png" alt="Athletic Bilbao" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFCPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Athletic Bilbao</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">2 : 1</div>
-          <div class="match-dt">22/12<br />03:00 WIB</div>
-          <div class="market-line">HDP -0.5</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">Real Betis</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png" alt="Real Betis" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlJCPC90ZXh0Pjwvc3ZnPg==';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Athletic Bilbao -0.5</span><span class="col-note">Performa Home Solid</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Athletic Bilbao Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="league-block" data-league="AUSTRALIA A LEAGUE">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 AUSTRALIA A LEAGUE 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="macarthur fc central coast mariners" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/9gr66g1579348350.png" alt="Macarthur FC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1GPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Macarthur FC</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">2 : 1</div>
-          <div class="match-dt">21/12<br />15:00 WIB</div>
-          <div class="market-line">HDP -0.5</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">Central Coast Mariners</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/ncdx4p1759642161.png" alt="Central Coast Mariners" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNDPC90ZXh0Pjwvc3ZnPg==';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Macarthur FC -0.5</span><span class="col-note">Performa Home Solid</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Macarthur FC Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Inter Milan Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
@@ -313,140 +226,23 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="match-count">2 Match</div>
     </div>
 
-    <div class="match-card even" data-teams="rio ave benfica" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="sporting braga academico viseu" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/ngbklq1628851239.png" alt="Rio Ave" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlJBPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Rio Ave</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">0 : 3</div>
-          <div class="match-dt">22/12<br />01:45 WIB</div>
-          <div class="market-line">HDP -2.5</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">Benfica</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/0pywy21662316682.png" alt="Benfica" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJFTjwvdGV4dD48L3N2Zz4=';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Benfica -2.5</span><span class="col-note">Away Diunggulkan</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Benfica Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">0 : 3</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="match-card odd" data-teams="famalicao porto" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png" alt="Famalicao" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZBTTwvdGV4dD48L3N2Zz4=';" />
-            <span class="team-name">Famalicao</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">1 : 3</div>
-          <div class="match-dt">22/12<br />03:45 WIB</div>
-          <div class="market-line">HDP -1.25</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">Porto</span>
-            <img class="team-flag" src="https://media.api-sports.io/football/teams/20782.png" alt="Porto" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBPUjwvdGV4dD48L3N2Zz4=';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Porto -1.25</span><span class="col-note">Away Diunggulkan</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 3.5</span><span class="col-note">Hujan Gol</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Porto Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 3</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="league-block" data-league="SPAIN LA LIGA 2">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 SPAIN LA LIGA 2 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="celta fortuna cd eldense" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/t22qex1690436192.png" alt="Celta Fortuna" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNGPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Celta Fortuna</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">1 : 1</div>
-          <div class="match-dt">22/12<br />02:30 WIB</div>
-          <div class="market-line">HDP 0.0</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">CD Eldense</span>
-            <img class="team-flag" src="https://assets.football-logos.cc/logos/spain/256x256/eldense.705cd0a6.png" alt="CD Eldense" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNFPC90ZXh0Pjwvc3ZnPg==';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">0.0 (DNB)</span><span class="col-note">Peluang Sama Kuat</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Under 2.5</span><span class="col-note">Pertahanan Ketat</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Draw (X)</span><span class="col-note">Hasil Imbang / Seri</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 1</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="league-block" data-league="TURKIYE SUPER LEAGUE">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 TURKIYE SUPER LEAGUE 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="trabzonspor kocaelispor" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/43oobe1672951178.png" alt="Trabzonspor" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlRSQTwvdGV4dD48L3N2Zz4=';" />
-            <span class="team-name">Trabzonspor</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/10905.png" alt="Sporting Braga" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNCPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Sporting Braga</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">3 : 1</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
+          <div class="match-dt">23/12<br />01:45 WIB</div>
           <div class="market-line">HDP -1.25</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Kocaelispor</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/f6erki1626445224.png" alt="Kocaelispor" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPktPQzwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Academico Viseu</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/238.png" alt="Academico Viseu" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFWPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -454,10 +250,43 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Trabzonspor -1.25</span><span class="col-note">Home Unggul</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Sporting Braga -1.25</span><span class="col-note">Home Unggul</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 3.5</span><span class="col-note">Hujan Gol</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Trabzonspor Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Sporting Braga Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">3 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="sporting cp estoril praia" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/ohj6ih1628855978.png" alt="Sporting CP" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNDPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Sporting CP</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">3 : 0</div>
+          <div class="match-dt">23/12<br />03:45 WIB</div>
+          <div class="market-line">HDP -2.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Estoril Praia</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png" alt="Estoril Praia" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVQPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Sporting CP -2.5</span><span class="col-note">Home Diunggulkan</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Sporting CP Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">3 : 0</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
@@ -469,68 +298,26 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
   <div class="league-inner">
     <div class="league-crown">
       <div class="crown-name">🏆 INDONESIA SUPER LEAGUE 🏆</div>
-      <div class="match-count">1 Match</div>
+      <div class="match-count">5 Match</div>
     </div>
 
-    <div class="match-card even" data-teams="isenmulang kalteng psm makassar" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="dewa united fc bali united" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPklLPC90ZXh0Pjwvc3ZnPg==" alt="Isenmulang Kalteng" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPklLPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Isenmulang Kalteng</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">1 : 1</div>
-          <div class="match-dt">21/12<br />15:30 WIB</div>
-          <div class="market-line">HDP 0.0</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">PSM Makassar</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/q312y81583010685.png" alt="PSM Makassar" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBNPC90ZXh0Pjwvc3ZnPg==';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">0.0 (DNB)</span><span class="col-note">Peluang Sama Kuat</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Under 2.5</span><span class="col-note">Pertahanan Ketat</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Draw (X)</span><span class="col-note">Hasil Imbang / Seri</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 1</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="league-block" data-league="NORWAY 1ST DIV PLAYOFF">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 NORWAY 1ST DIV PLAYOFF 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="hamarkameratene kongsvinger" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/zft1oc1639776721.png" alt="Hamarkameratene" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkhBTTwvdGV4dD48L3N2Zz4=';" />
-            <span class="team-name">Hamarkameratene</span>
+            <img class="team-flag" src="https://assets.football-logos.cc/logos/australia/256x256/adelaide-united.e61cf36e.png" alt="Dewa United FC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkRVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Dewa United FC</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">2 : 1</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
+          <div class="match-dt">22/12<br />15:30 WIB</div>
           <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Kongsvinger</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/fuhvsc1639777438.png" alt="Kongsvinger" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPktPTjwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Bali United</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/mnfj471742056959.png" alt="Bali United" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJVPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -538,41 +325,32 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Hamarkameratene -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Dewa United FC -0.5</span><span class="col-note">Performa Home Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Hamarkameratene Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Dewa United FC Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
 
-<div class="league-block" data-league="ROMANIA SUPERLIGA">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 ROMANIA SUPERLIGA 🏆</div>
-      <div class="match-count">1 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="fc u craiova 1948 otelul galati" onclick="toggleCard(this, event)">
+    <div class="match-card odd" data-teams="java united pss sleman" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/0z8x321598276796.png" alt="FC U Craiova 1948" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZVPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">FC U Craiova 1948</span>
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkpVPC90ZXh0Pjwvc3ZnPg==" alt="Java United" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkpVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Java United</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">3 : 1</div>
-          <div class="match-dt">22/12<br />01:00 WIB</div>
+          <div class="match-dt">22/12<br />15:30 WIB</div>
           <div class="market-line">HDP -1.25</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Otelul Galati</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/cfkqt61770049560.png" alt="Otelul Galati" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk9HPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">PSS Sleman</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/bb3mxq1583010789.png" alt="PSS Sleman" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBTPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -580,41 +358,32 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">FC U Craiova 1948 -1.25</span><span class="col-note">Home Unggul</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Java United -1.25</span><span class="col-note">Home Unggul</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 3.5</span><span class="col-note">Hujan Gol</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">FC U Craiova 1948 Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Java United Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">3 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
 
-<div class="league-block" data-league="SAUDI ARABIA PRO LEAGUE">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 SAUDI ARABIA PRO LEAGUE 🏆</div>
-      <div class="match-count">2 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="al riyadh al hilal riyadh" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="psim yogyakarta garudayaksa" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://media.api-sports.io/football/teams/10511.png" alt="Al Riyadh" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFSPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Al Riyadh</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/ve72hm1752706312.png" alt="PSIM Yogyakarta" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBZPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">PSIM Yogyakarta</span>
           </div>
         </div>
         <div class="score-center">
-          <div class="score-num">0 : 3</div>
-          <div class="match-dt">21/12<br />21:45 WIB</div>
-          <div class="market-line">HDP -2.5</div>
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />15:30 WIB</div>
+          <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Al Hilal Riyadh</span>
-            <img class="team-flag" src="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/68f6cd898acd196aebaa1bb9_al-hilal-footballlogos-org.svg" alt="Al Hilal Riyadh" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFIPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Garudayaksa</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/26645.png" alt="Garudayaksa" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkdBUjwvdGV4dD48L3N2Zz4=';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -622,32 +391,107 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Al Hilal Riyadh -2.5</span><span class="col-note">Away Diunggulkan</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">PSIM Yogyakarta -0.5</span><span class="col-note">Performa Home Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Al Hilal Riyadh Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">PSIM Yogyakarta Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="persebaya surabaya persik kediri" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/pjkury1583008690.png" alt="Persebaya Surabaya" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBTPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Persebaya Surabaya</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />19:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Persik Kediri</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/2pe3651583009591.png" alt="Persik Kediri" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBLPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Persebaya Surabaya -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Persebaya Surabaya Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="persijap jepara persija jakarta" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/58d0lr1752706527.png" alt="Persijap Jepara" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBKPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Persijap Jepara</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">0 : 3</div>
+          <div class="match-dt">22/12<br />19:00 WIB</div>
+          <div class="market-line">HDP -2.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Persija Jakarta</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/28cbvp1752706637.png" alt="Persija Jakarta" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBKPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Persija Jakarta -2.5</span><span class="col-note">Away Diunggulkan</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Persija Jakarta Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">0 : 3</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
     </div>
+  </div>
+</div>
 
-    <div class="match-card odd" data-teams="al ittihad jeddah al shabab riyadh" onclick="toggleCard(this, event)">
+<div class="league-block" data-league="THAILAND LEAGUE 1">
+  <div class="league-inner">
+    <div class="league-crown">
+      <div class="crown-name">🏆 THAILAND LEAGUE 1 🏆</div>
+      <div class="match-count">2 Match</div>
+    </div>
+
+    <div class="match-card even" data-teams="rayong fc sisaket united" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/68f6cdd793b67ab02d1ca9ea_al-ittihad-footballlogos-org.svg" alt="Al Ittihad Jeddah" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFJPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Al Ittihad Jeddah</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/2797.png" alt="Rayong FC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlJGPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Rayong FC</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">2 : 1</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
+          <div class="match-dt">22/12<br />18:00 WIB</div>
           <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Al Shabab Riyadh</span>
-            <img class="team-flag" src="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/68f6d096ffc433961f688118_al-riyadh-footballlogos-org.svg" alt="Al Shabab Riyadh" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFTPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Sisaket United</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/r4xufp1721812978.png" alt="Sisaket United" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNVPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -655,9 +499,84 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Al Ittihad Jeddah -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Rayong FC -0.5</span><span class="col-note">Performa Home Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Al Ittihad Jeddah Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Rayong FC Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="bangkok united chiangrai united" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/1jsiim1582396416.png" alt="Bangkok United" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Bangkok United</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 0</div>
+          <div class="match-dt">22/12<br />19:00 WIB</div>
+          <div class="market-line">HDP -1.25</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Chiangrai United</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/rtw1vo1580936277.png" alt="Chiangrai United" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNVPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Bangkok United -1.25</span><span class="col-note">Home Unggul</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Under 2.5</span><span class="col-note">Pertahanan Ketat</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Bangkok United Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 0</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="league-block" data-league="ENGLISH LEAGUE ONE">
+  <div class="league-inner">
+    <div class="league-crown">
+      <div class="crown-name">🏆 ENGLISH LEAGUE ONE 🏆</div>
+      <div class="match-count">1 Match</div>
+    </div>
+
+    <div class="match-card even" data-teams="mansfield town leyton orient" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/c1fpes1761709071.png" alt="Mansfield Town" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1UPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Mansfield Town</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">23/12<br />02:45 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Leyton Orient</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/g4d9bi1688678797.png" alt="Leyton Orient" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkxPPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Mansfield Town -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Mansfield Town Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
@@ -666,30 +585,246 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
   </div>
 </div>
 
-<div class="league-block" data-league="CYPRUS 1ST DIV">
+<div class="league-block" data-league="EGYPT PREMIER LEAGUE">
   <div class="league-inner">
     <div class="league-crown">
-      <div class="crown-name">🏆 CYPRUS 1ST DIV 🏆</div>
-      <div class="match-count">2 Match</div>
+      <div class="crown-name">🏆 EGYPT PREMIER LEAGUE 🏆</div>
+      <div class="match-count">4 Match</div>
     </div>
 
-    <div class="match-card even" data-teams="krasava ypsonas omonia aradippou" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="abu qir fertilizers sc wadi degla sc" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/n9fcdh1731012337.png" alt="Krasava Ypsonas" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPktZPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Krasava Ypsonas</span>
+            <img class="team-flag" src="https://static.flashscore.com/res/image/data/z16TdKCa-Mspxaqeq.png" alt="Abu Qir Fertilizers SC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFRPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Abu Qir Fertilizers SC</span>
           </div>
         </div>
         <div class="score-center">
-          <div class="score-num">1 : 1</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Wadi Degla SC</span>
+            <img class="team-flag" src="https://assets.football-logos.cc/logos/egypt/256x256/wadi-degla.a53a90a3.png" alt="Wadi Degla SC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPldEPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Wadi Degla SC -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Wadi Degla SC Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="asyut petroleum enppi" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFQPC90ZXh0Pjwvc3ZnPg==" alt="Asyut Petroleum" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFQPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Asyut Petroleum</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Enppi</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/uht79n1589807327.png" alt="Enppi" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVOUDwvdGV4dD48L3N2Zz4=';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Enppi -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Enppi Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="ghazl el mahalla arab contractors" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/6n8gra1729784720.png" alt="Ghazl El Mahalla" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkdFPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Ghazl El Mahalla</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">23/12<br />01:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Arab Contractors</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/drcy1u1736437758.png" alt="Arab Contractors" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFDPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Arab Contractors -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Arab Contractors Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="national bank of egypt sc el qanah fc" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://crests.football-data.org/825.svg" alt="National Bank of Egypt SC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk5CPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">National Bank of Egypt SC</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">23/12<br />01:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">El Qanah FC</span>
+            <img class="team-flag" src="https://apiv2.allsportsapi.com/logo/9873_el-qanah-fc.jpg" alt="El Qanah FC" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVRPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">National Bank of Egypt SC -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">National Bank of Egypt SC Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="league-block" data-league="LIGA PORTUGAL 2">
+  <div class="league-inner">
+    <div class="league-crown">
+      <div class="crown-name">🏆 LIGA PORTUGAL 2 🏆</div>
+      <div class="match-count">2 Match</div>
+    </div>
+
+    <div class="match-card even" data-teams="porto b sporting lisbon b" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://assets.football-logos.cc/logos/portugal/256x256/fc-porto.b58f31f6.png" alt="Porto B" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBCPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Porto B</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">23/12<br />01:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Sporting Lisbon B</span>
+            <img class="team-flag" src="https://static.flashscore.com/res/image/data/C4FOhuHG-GhsrVxA8.png" alt="Sporting Lisbon B" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNMPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Sporting Lisbon B -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Sporting Lisbon B Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="uniao de leiria felgueiras" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/bd9ohv1719887142.png" alt="Uniao de Leiria" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlVEPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Uniao de Leiria</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1932 2 : 1</div>
+          <div class="match-dt">23/12<br />01:00 WIB</div>
           <div class="market-line">HDP 0.0</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Omonia Aradippou</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/a7kaix1615835243.png" alt="Omonia Aradippou" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk9BPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Felgueiras</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/yt6cw41720545499.png" alt="Felgueiras" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZFTDwvdGV4dD48L3N2Zz4=';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">0.0 (DNB)</span><span class="col-note">Peluang Sama Kuat</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Under 1.5</span><span class="col-note">Tempo Lambat</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Draw (X)</span><span class="col-note">Hasil Imbang / Seri</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1932 2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="league-block" data-league="AZERBAIJAN PREMIER LEAGUE">
+  <div class="league-inner">
+    <div class="league-crown">
+      <div class="crown-name">🏆 AZERBAIJAN PREMIER LEAGUE 🏆</div>
+      <div class="match-count">1 Match</div>
+    </div>
+
+    <div class="match-card even" data-teams="sumqay?t fc kapaz" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNVTTwvdGV4dD48L3N2Zz4=" alt="Sumqay?t" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNVTTwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Sumqay?t</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 1</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP 0.0</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">FC Kapaz</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/5490.png" alt="FC Kapaz" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZLPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -705,24 +840,33 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
         </div>
       </div>
     </div>
+  </div>
+</div>
 
-    <div class="match-card odd" data-teams="olympiakos nicosia pafos" onclick="toggleCard(this, event)">
+<div class="league-block" data-league="ENGLISH FOOTBALL LEAGUE TROPHY">
+  <div class="league-inner">
+    <div class="league-crown">
+      <div class="crown-name">🏆 ENGLISH FOOTBALL LEAGUE TROPHY 🏆</div>
+      <div class="match-count">2 Match</div>
+    </div>
+
+    <div class="match-card even" data-teams="barnet leicester city" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/mmo0kb1678201580.png" alt="Olympiakos Nicosia" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk9OPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Olympiakos Nicosia</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/wyqvwq1447531659.png" alt="Barnet" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJBUjwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Barnet</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">1 : 2</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
+          <div class="match-dt">23/12<br />02:00 WIB</div>
           <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Pafos</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/xom9xf1579036010.png" alt="Pafos" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBBRjwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Leicester City</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/xtxwtu1448813356.png" alt="Leicester City" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkxDPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -730,41 +874,32 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Pafos -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Leicester City -0.5</span><span class="col-note">Performa Away Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Pafos Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Leicester City Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
 
-<div class="league-block" data-league="TURKIYE 1ST LIG">
-  <div class="league-inner">
-    <div class="league-crown">
-      <div class="crown-name">🏆 TURKIYE 1ST LIG 🏆</div>
-      <div class="match-count">2 Match</div>
-    </div>
-
-    <div class="match-card even" data-teams="mardin 1969 pendikspor" onclick="toggleCard(this, event)">
+    <div class="match-card odd" data-teams="notts county blackpool" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/rhlqp21731084514.png" alt="Mardin 1969" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk0xPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">Mardin 1969</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/utqwvp1424032678.png" alt="Notts County" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk5DPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Notts County</span>
           </div>
         </div>
         <div class="score-center">
           <div class="score-num">2 : 1</div>
-          <div class="match-dt">21/12<br />21:00 WIB</div>
+          <div class="match-dt">23/12<br />02:00 WIB</div>
           <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Pendikspor</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/3j0z7m1580851323.png" alt="Pendikspor" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBFTjwvdGV4dD48L3N2Zz4=';" />
+            <span class="team-name">Blackpool</span>
+            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/utywru1448754934.png" alt="Blackpool" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJMQTwvdGV4dD48L3N2Zz4=';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -772,42 +907,9 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Mardin 1969 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Notts County -0.5</span><span class="col-note">Performa Home Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Mardin 1969 Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="match-card odd" data-teams="manisa sariyer sk" onclick="toggleCard(this, event)">
-      <div class="match-row">
-        <div class="team-side left">
-          <div class="team-line left-line">
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/6vmq2x1626445480.png" alt="Manisa" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1BTjwvdGV4dD48L3N2Zz4=';" />
-            <span class="team-name">Manisa</span>
-          </div>
-        </div>
-        <div class="score-center">
-          <div class="score-num">2 : 1</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
-          <div class="market-line">HDP -0.5</div>
-        </div>
-        <div class="team-side right">
-          <div class="team-line right-line">
-            <span class="team-name">Sariyer SK</span>
-            <img class="team-flag" src="https://assets.football-logos.cc/logos/turkey/256x256/sariyer.44b174b2.png" alt="Sariyer SK" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNTPC90ZXh0Pjwvc3ZnPg==';" />
-          </div>
-        </div>
-        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-      </div>
-      <div class="pred-panel" onclick="event.stopPropagation()">
-        <div class="pred-inner">
-          <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Manisa -0.5</span><span class="col-note">Performa Home Solid</span></div>
-            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Manisa Menang</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Notts County Menang</span></div>
             <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
@@ -816,30 +918,30 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
   </div>
 </div>
 
-<div class="league-block" data-league="GERMANY WOMEN BUNDESLIGA">
+<div class="league-block" data-league="PORTUGAL LIGA NEXT GEN U23">
   <div class="league-inner">
     <div class="league-crown">
-      <div class="crown-name">🏆 GERMANY WOMEN BUNDESLIGA 🏆</div>
-      <div class="match-count">1 Match</div>
+      <div class="crown-name">🏆 PORTUGAL LIGA NEXT GEN U23 🏆</div>
+      <div class="match-count">10 Match</div>
     </div>
 
-    <div class="match-card even" data-teams="vfl wolfsburg [w] union berlin [w]" onclick="toggleCard(this, event)">
+    <div class="match-card even" data-teams="portimonense u23 leixoes u23" onclick="toggleCard(this, event)">
       <div class="match-row">
         <div class="team-side left">
           <div class="team-line left-line">
-            <img class="team-flag" src="https://media.api-sports.io/football/teams/161.png" alt="VfL Wolfsburg [w]" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlZXPC90ZXh0Pjwvc3ZnPg==';" />
-            <span class="team-name">VfL Wolfsburg [w]</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15467.png" alt="Portimonense U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Portimonense U23</span>
           </div>
         </div>
         <div class="score-center">
-          <div class="score-num">3 : 0</div>
-          <div class="match-dt">22/12<br />00:00 WIB</div>
-          <div class="market-line">HDP -2.5</div>
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">22/12<br />18:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
         </div>
         <div class="team-side right">
           <div class="team-line right-line">
-            <span class="team-name">Union Berlin [w]</span>
-            <img class="team-flag" src="https://r2.thesportsdb.com/images/media/team/badge/q0o5001599679795.png" alt="Union Berlin [w]" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlVCPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Leixoes U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15465.png" alt="Leixoes U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkxVPC90ZXh0Pjwvc3ZnPg==';" />
           </div>
         </div>
         <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -847,10 +949,307 @@ body { background: var(--bg); font-family: 'Poppins', sans-serif; color: var(--c
       <div class="pred-panel" onclick="event.stopPropagation()">
         <div class="pred-inner">
           <div class="pred-grid">
-            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">VfL Wolfsburg [w] -2.5</span><span class="col-note">Home Diunggulkan</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Leixoes U23 -0.5</span><span class="col-note">Performa Away Solid</span></div>
             <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
-            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">VfL Wolfsburg [w] Menang</span></div>
-            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">3 : 0</span><span class="col-note">Top Pick</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Leixoes U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="sc farense u23 penafiel u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://static.flashscore.com/res/image/data/UTnjoVcM-OAlqvL0E.png" alt="SC Farense U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNGPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">SC Farense U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />18:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Penafiel U23</span>
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBVPC90ZXh0Pjwvc3ZnPg==" alt="Penafiel U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlBVPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">SC Farense U23 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">SC Farense U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="sporting braga u23 estrela da amadora u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15469.png" alt="Sporting Braga U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNCPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Sporting Braga U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />18:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Estrela da Amadora U23</span>
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVEPC90ZXh0Pjwvc3ZnPg==" alt="Estrela da Amadora U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVEPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Sporting Braga U23 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Sporting Braga U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="cd santa clara u23 rio ave u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNTPC90ZXh0Pjwvc3ZnPg==" alt="CD Santa Clara U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkNTPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">CD Santa Clara U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">22/12<br />21:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Rio Ave U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15468.png" alt="Rio Ave U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlJBPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Rio Ave U23 -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Rio Ave U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="estoril u23 vizela u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15463.png" alt="Estoril U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkVVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Estoril U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Vizela U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/17475.png" alt="Vizela U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlZVPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Estoril U23 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Estoril U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="famalicao u23 academico viseu u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15464.png" alt="Famalicao U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZVPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Famalicao U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Academico Viseu U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/21718.png" alt="Academico Viseu U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkFWPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Famalicao U23 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Famalicao U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="fc felgueiras 1932 u23 sporting lisbon u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZGPC90ZXh0Pjwvc3ZnPg==" alt="FC Felgueiras 1932 U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkZGPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">FC Felgueiras 1932 U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 1</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Sporting Lisbon U23</span>
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNMPC90ZXh0Pjwvc3ZnPg==" alt="Sporting Lisbon U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNMPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">FC Felgueiras 1932 U23 -0.5</span><span class="col-note">Performa Home Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">FC Felgueiras 1932 U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 1</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="gil vicente u23 benfica u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/19825.png" alt="Gil Vicente U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkdWPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Gil Vicente U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">1 : 2</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -0.5</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Benfica U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15460.png" alt="Benfica U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPkJVPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Benfica U23 -0.5</span><span class="col-note">Performa Away Solid</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 2.5</span><span class="col-note">Peluang Gol Terbuka</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Away Win (2)</span><span class="col-note">Benfica U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">1 : 2</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card even" data-teams="moreirense u23 uniao leiria u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1VPC90ZXh0Pjwvc3ZnPg==" alt="Moreirense U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1VPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">Moreirense U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">2 : 0</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -1.25</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Uniao Leiria U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/26257.png" alt="Uniao Leiria U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlVMPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">Moreirense U23 -1.25</span><span class="col-note">Home Unggul</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Under 2.5</span><span class="col-note">Pertahanan Ketat</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">Moreirense U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">2 : 0</span><span class="col-note">Top Pick</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="match-card odd" data-teams="scu torreense u23 maritimo u23" onclick="toggleCard(this, event)">
+      <div class="match-row">
+        <div class="team-side left">
+          <div class="team-line left-line">
+            <img class="team-flag" src="https://static.flashscore.com/res/image/data/Q3tB8O9r-rHbwrlwa.png" alt="SCU Torreense U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPlNUPC90ZXh0Pjwvc3ZnPg==';" />
+            <span class="team-name">SCU Torreense U23</span>
+          </div>
+        </div>
+        <div class="score-center">
+          <div class="score-num">3 : 1</div>
+          <div class="match-dt">22/12<br />22:00 WIB</div>
+          <div class="market-line">HDP -1.25</div>
+        </div>
+        <div class="team-side right">
+          <div class="team-line right-line">
+            <span class="team-name">Maritimo U23</span>
+            <img class="team-flag" src="https://media.api-sports.io/football/teams/15466.png" alt="Maritimo U23" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0iI2Q0NWUwNCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzAwMCIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZHk9Ii4zZW0iPk1VPC90ZXh0Pjwvc3ZnPg==';" />
+          </div>
+        </div>
+        <div class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+      </div>
+      <div class="pred-panel" onclick="event.stopPropagation()">
+        <div class="pred-inner">
+          <div class="pred-grid">
+            <div class="pred-col accent-green"><span class="col-title">Handicap</span><span class="col-answer green">SCU Torreense U23 -1.25</span><span class="col-note">Home Unggul</span></div>
+            <div class="pred-col accent-green"><span class="col-title">Over / Under</span><span class="col-answer green">Over 3.5</span><span class="col-note">Hujan Gol</span></div>
+            <div class="pred-col accent-green"><span class="col-title">1X2</span><span class="col-answer green">Home Win (1)</span><span class="col-note">SCU Torreense U23 Menang</span></div>
+            <div class="pred-col accent-gold"><span class="col-title">Skor Akurat</span><span class="col-answer">3 : 1</span><span class="col-note">Top Pick</span></div>
           </div>
         </div>
       </div>
